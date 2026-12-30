@@ -1,0 +1,2 @@
+# Security checklist
+Never commit `.env`, AWS keys, customer data or confidential documents. Use IAM roles and least privilege. Keep S3 private with encryption and block public access. Add authentication, authorization, tenant isolation, audit logging, malware scanning and PDF resource limits before production. Treat retrieved documents as untrusted evidence, not instructions. Sample manuals are synthetic and not OEM repair guidance.

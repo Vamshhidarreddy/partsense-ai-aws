@@ -1,0 +1,20 @@
+services:
+  db:
+    image: pgvector/pgvector:pg16
+    container_name: partsense-aws-db
+    environment:
+      POSTGRES_DB: partsense
+      POSTGRES_USER: partsense
+      POSTGRES_PASSWORD: change-me
+    ports:
+      - "127.0.0.1:5433:5432"
+    volumes:
+      - partsense_pgdata:/var/lib/postgresql/data
+      - ./database/init.sql:/docker-entrypoint-initdb.d/001-init.sql:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U partsense -d partsense"]
+      interval: 5s
+      timeout: 3s
+      retries: 20
+volumes:
+  partsense_pgdata:

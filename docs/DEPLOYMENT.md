@@ -1,0 +1,2 @@
+# AWS deployment design
+A production topology can use ECS Fargate for FastAPI, RDS PostgreSQL with pgvector (verify regional/version support), private S3 for documents, Bedrock Runtime for inference, IAM task roles, CloudWatch and Secrets Manager inside a VPC. This repository does not provision resources. Review model availability, security, quotas and costs before deployment. Bedrock inference and AWS infrastructure may incur charges.

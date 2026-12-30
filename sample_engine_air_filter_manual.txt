@@ -1,0 +1,34 @@
+# Automotive Technical Manual – Engine Air Filter
+
+Document ID: TEST-AF-001
+Document Type: Automotive Maintenance Guide
+System: Engine Air Intake System
+
+## 1. Purpose
+
+The engine air filter removes dust, dirt, pollen and other airborne particles from the air entering the engine.
+
+## 2. Function
+
+The engine requires clean air for efficient combustion. The air filter prevents contaminants from entering the intake system and protects internal engine components from premature wear.
+
+## 3. Common Symptoms of a Clogged Air Filter
+
+- Reduced engine performance.
+- Poor fuel efficiency.
+- Restricted airflow to the engine.
+- Increased engine intake restriction.
+
+## 4. Inspection and Maintenance
+
+Inspect the engine air filter according to the vehicle manufacturer's recommended maintenance schedule.
+
+Replace the filter if it is excessively dirty, damaged or clogged.
+
+Do not operate the vehicle without the correct air filter installed.
+
+## 5. Safety
+
+Always switch off the engine before inspecting the air filter housing. Follow the vehicle manufacturer's maintenance instructions.
+
+End of test document.

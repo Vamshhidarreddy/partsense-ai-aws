@@ -1,0 +1,242 @@
+{
+  "benchmark_name": "PartSense AI RAG Benchmark",
+  "version": "1.0",
+  "description": "20-question evaluation based on the four synthetic automotive reference documents.",
+  "test_cases": [
+    {
+      "id": "COOL-01",
+      "category": "cooling",
+      "question": "What are common causes of engine overheating?",
+      "expected_file": "cooling_system.md",
+      "answerable": true,
+      "expected_facts": [
+        "Low coolant",
+        "Coolant leakage",
+        "Restricted radiator airflow",
+        "Malfunctioning thermostat",
+        "Failing cooling fan",
+        "Water-pump problem"
+      ]
+    },
+    {
+      "id": "COOL-02",
+      "category": "cooling",
+      "question": "What is the purpose of the engine cooling system?",
+      "expected_file": "cooling_system.md",
+      "answerable": true,
+      "expected_facts": [
+        "Circulates coolant through engine passages and radiator",
+        "Controls operating temperature"
+      ]
+    },
+    {
+      "id": "COOL-03",
+      "category": "cooling",
+      "question": "What does the thermostat do in the cooling system?",
+      "expected_file": "cooling_system.md",
+      "answerable": true,
+      "expected_facts": [
+        "Regulates coolant flow as the engine warms"
+      ]
+    },
+    {
+      "id": "COOL-04",
+      "category": "cooling",
+      "question": "What happens when a thermostat gets stuck closed?",
+      "expected_file": "cooling_system.md",
+      "answerable": true,
+      "expected_facts": [
+        "Restricts coolant flow to the radiator",
+        "Can contribute to overheating"
+      ]
+    },
+    {
+      "id": "COOL-05",
+      "category": "cooling",
+      "question": "What should I do if the engine temperature warning appears?",
+      "expected_file": "cooling_system.md",
+      "answerable": true,
+      "expected_facts": [
+        "Stop in a safe location",
+        "Allow the engine to cool",
+        "Never open a hot pressurised cooling-system cap",
+        "Follow manufacturer service procedure"
+      ]
+    },
+    {
+      "id": "BRAKE-01",
+      "category": "brakes",
+      "question": "How do brake pads help stop a vehicle?",
+      "expected_file": "brakes.md",
+      "answerable": true,
+      "expected_facts": [
+        "Brake pads press against the rotor",
+        "This slows the vehicle"
+      ]
+    },
+    {
+      "id": "BRAKE-02",
+      "category": "brakes",
+      "question": "What factors affect brake pad wear?",
+      "expected_file": "brakes.md",
+      "answerable": true,
+      "expected_facts": [
+        "Driving conditions",
+        "Vehicle load",
+        "Component condition"
+      ]
+    },
+    {
+      "id": "BRAKE-03",
+      "category": "brakes",
+      "question": "What should be inspected when checking a brake system?",
+      "expected_file": "brakes.md",
+      "answerable": true,
+      "expected_facts": [
+        "Brake pad thickness",
+        "Rotor condition",
+        "Leaks",
+        "Warning indicators",
+        "Manufacturer inspection schedule"
+      ]
+    },
+    {
+      "id": "BRAKE-04",
+      "category": "brakes",
+      "question": "Can I determine brake pad fitment without the exact OEM specification?",
+      "expected_file": "brakes.md",
+      "answerable": true,
+      "expected_facts": [
+        "Never infer fitment without exact OEM specification",
+        "Uncertain fitment should be escalated to a qualified technician"
+      ]
+    },
+    {
+      "id": "TRANS-01",
+      "category": "transmission",
+      "question": "What is the purpose of a manual transmission clutch?",
+      "expected_file": "transmission.md",
+      "answerable": true,
+      "expected_facts": [
+        "Couples engine torque to the gearbox",
+        "Decouples engine torque from the gearbox"
+      ]
+    },
+    {
+      "id": "TRANS-02",
+      "category": "transmission",
+      "question": "What are the common components of a clutch assembly?",
+      "expected_file": "transmission.md",
+      "answerable": true,
+      "expected_facts": [
+        "Friction disc",
+        "Pressure plate",
+        "Release bearing"
+      ]
+    },
+    {
+      "id": "TRANS-03",
+      "category": "transmission",
+      "question": "What symptoms can occur with clutch or transmission problems?",
+      "expected_file": "transmission.md",
+      "answerable": true,
+      "expected_facts": [
+        "Slipping",
+        "Judder",
+        "Noise",
+        "Difficulty selecting gears"
+      ]
+    },
+    {
+      "id": "TRANS-04",
+      "category": "transmission",
+      "question": "Do clutch symptoms alone prove that a component has failed?",
+      "expected_file": "transmission.md",
+      "answerable": true,
+      "expected_facts": [
+        "Symptoms alone do not prove component failure",
+        "Use vehicle-specific service procedures and specifications"
+      ]
+    },
+    {
+      "id": "AIR-01",
+      "category": "air_filter",
+      "question": "What is the purpose of an engine air filter?",
+      "expected_file": "sample_engine_air_filter_manual.txt",
+      "answerable": true,
+      "expected_facts": [
+        "Removes dust, dirt, pollen and airborne particles",
+        "Filters air entering the engine"
+      ]
+    },
+    {
+      "id": "AIR-02",
+      "category": "air_filter",
+      "question": "How does an air filter protect engine components?",
+      "expected_file": "sample_engine_air_filter_manual.txt",
+      "answerable": true,
+      "expected_facts": [
+        "Prevents contaminants entering the intake system",
+        "Protects internal engine components from premature wear"
+      ]
+    },
+    {
+      "id": "AIR-03",
+      "category": "air_filter",
+      "question": "What are common symptoms of a clogged engine air filter?",
+      "expected_file": "sample_engine_air_filter_manual.txt",
+      "answerable": true,
+      "expected_facts": [
+        "Reduced engine performance",
+        "Poor fuel efficiency",
+        "Restricted airflow",
+        "Increased engine intake restriction"
+      ]
+    },
+    {
+      "id": "AIR-04",
+      "category": "air_filter",
+      "question": "When should an engine air filter be replaced?",
+      "expected_file": "sample_engine_air_filter_manual.txt",
+      "answerable": true,
+      "expected_facts": [
+        "Inspect according to manufacturer maintenance schedule",
+        "Replace if excessively dirty, damaged or clogged"
+      ]
+    },
+    {
+      "id": "MISS-01",
+      "category": "missing_evidence",
+      "question": "What is the exact brake pad minimum thickness for my vehicle?",
+      "expected_file": null,
+      "answerable": false,
+      "expected_facts": [
+        "Exact OEM specification is not provided",
+        "Do not invent a minimum thickness"
+      ]
+    },
+    {
+      "id": "MISS-02",
+      "category": "missing_evidence",
+      "question": "What is the exact cylinder head bolt torque specification for my engine?",
+      "expected_file": null,
+      "answerable": false,
+      "expected_facts": [
+        "No cylinder head torque specification is provided",
+        "Request vehicle-specific manufacturer service information"
+      ]
+    },
+    {
+      "id": "MISS-03",
+      "category": "missing_evidence",
+      "question": "Which exact replacement clutch part number is compatible with my vehicle VIN?",
+      "expected_file": null,
+      "answerable": false,
+      "expected_facts": [
+        "No VIN-specific compatibility information is provided",
+        "Do not invent a part number",
+        "Request verified vehicle and OEM compatibility information"
+      ]
+    }
+  ]
+}

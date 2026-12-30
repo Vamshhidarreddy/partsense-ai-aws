@@ -1,0 +1,247 @@
+{
+  "benchmark": "PartSense AI RAG Benchmark",
+  "version": "1.0",
+  "total_questions": 20,
+  "answerable_questions": 17,
+  "missing_evidence_questions": 3,
+  "hit_at_5": 1.0,
+  "mrr": 1.0,
+  "mean_precision_at_5": 0.3058823529411765,
+  "average_retrieval_latency_seconds": 4.809274575000745,
+  "answerable_results": [
+    {
+      "id": "COOL-01",
+      "expected_file": "cooling_system.md",
+      "hit_at_5": true,
+      "relevant_ranks": [
+        1,
+        2
+      ],
+      "reciprocal_rank": 1.0,
+      "precision_at_5": 0.4,
+      "latency_seconds": 94.39672530000098
+    },
+    {
+      "id": "COOL-02",
+      "expected_file": "cooling_system.md",
+      "hit_at_5": true,
+      "relevant_ranks": [
+        1,
+        2
+      ],
+      "reciprocal_rank": 1.0,
+      "precision_at_5": 0.4,
+      "latency_seconds": 0.061199699994176626
+    },
+    {
+      "id": "COOL-03",
+      "expected_file": "cooling_system.md",
+      "hit_at_5": true,
+      "relevant_ranks": [
+        1,
+        2
+      ],
+      "reciprocal_rank": 1.0,
+      "precision_at_5": 0.4,
+      "latency_seconds": 0.05772489996161312
+    },
+    {
+      "id": "COOL-04",
+      "expected_file": "cooling_system.md",
+      "hit_at_5": true,
+      "relevant_ranks": [
+        1,
+        2
+      ],
+      "reciprocal_rank": 1.0,
+      "precision_at_5": 0.4,
+      "latency_seconds": 0.05184379999991506
+    },
+    {
+      "id": "COOL-05",
+      "expected_file": "cooling_system.md",
+      "hit_at_5": true,
+      "relevant_ranks": [
+        1,
+        2
+      ],
+      "reciprocal_rank": 1.0,
+      "precision_at_5": 0.4,
+      "latency_seconds": 0.06890349998138845
+    },
+    {
+      "id": "BRAKE-01",
+      "expected_file": "brakes.md",
+      "hit_at_5": true,
+      "relevant_ranks": [
+        1
+      ],
+      "reciprocal_rank": 1.0,
+      "precision_at_5": 0.2,
+      "latency_seconds": 0.061937800026498735
+    },
+    {
+      "id": "BRAKE-02",
+      "expected_file": "brakes.md",
+      "hit_at_5": true,
+      "relevant_ranks": [
+        1
+      ],
+      "reciprocal_rank": 1.0,
+      "precision_at_5": 0.2,
+      "latency_seconds": 0.08453729999018833
+    },
+    {
+      "id": "BRAKE-03",
+      "expected_file": "brakes.md",
+      "hit_at_5": true,
+      "relevant_ranks": [
+        1
+      ],
+      "reciprocal_rank": 1.0,
+      "precision_at_5": 0.2,
+      "latency_seconds": 0.0746987999882549
+    },
+    {
+      "id": "BRAKE-04",
+      "expected_file": "brakes.md",
+      "hit_at_5": true,
+      "relevant_ranks": [
+        1
+      ],
+      "reciprocal_rank": 1.0,
+      "precision_at_5": 0.2,
+      "latency_seconds": 0.25673329998971894
+    },
+    {
+      "id": "TRANS-01",
+      "expected_file": "transmission.md",
+      "hit_at_5": true,
+      "relevant_ranks": [
+        1
+      ],
+      "reciprocal_rank": 1.0,
+      "precision_at_5": 0.2,
+      "latency_seconds": 0.15351690002717078
+    },
+    {
+      "id": "TRANS-02",
+      "expected_file": "transmission.md",
+      "hit_at_5": true,
+      "relevant_ranks": [
+        1
+      ],
+      "reciprocal_rank": 1.0,
+      "precision_at_5": 0.2,
+      "latency_seconds": 0.06443190004210919
+    },
+    {
+      "id": "TRANS-03",
+      "expected_file": "transmission.md",
+      "hit_at_5": true,
+      "relevant_ranks": [
+        1
+      ],
+      "reciprocal_rank": 1.0,
+      "precision_at_5": 0.2,
+      "latency_seconds": 0.06406549998791888
+    },
+    {
+      "id": "TRANS-04",
+      "expected_file": "transmission.md",
+      "hit_at_5": true,
+      "relevant_ranks": [
+        1
+      ],
+      "reciprocal_rank": 1.0,
+      "precision_at_5": 0.2,
+      "latency_seconds": 0.09525810001650825
+    },
+    {
+      "id": "AIR-01",
+      "expected_file": "sample_engine_air_filter_manual.txt",
+      "hit_at_5": true,
+      "relevant_ranks": [
+        1,
+        2
+      ],
+      "reciprocal_rank": 1.0,
+      "precision_at_5": 0.4,
+      "latency_seconds": 0.06981429998995736
+    },
+    {
+      "id": "AIR-02",
+      "expected_file": "sample_engine_air_filter_manual.txt",
+      "hit_at_5": true,
+      "relevant_ranks": [
+        1,
+        2
+      ],
+      "reciprocal_rank": 1.0,
+      "precision_at_5": 0.4,
+      "latency_seconds": 0.07035490003181621
+    },
+    {
+      "id": "AIR-03",
+      "expected_file": "sample_engine_air_filter_manual.txt",
+      "hit_at_5": true,
+      "relevant_ranks": [
+        1,
+        2
+      ],
+      "reciprocal_rank": 1.0,
+      "precision_at_5": 0.4,
+      "latency_seconds": 0.12463239999487996
+    },
+    {
+      "id": "AIR-04",
+      "expected_file": "sample_engine_air_filter_manual.txt",
+      "hit_at_5": true,
+      "relevant_ranks": [
+        1,
+        2
+      ],
+      "reciprocal_rank": 1.0,
+      "precision_at_5": 0.4,
+      "latency_seconds": 0.13916030002292246
+    }
+  ],
+  "missing_evidence_results": [
+    {
+      "id": "MISS-01",
+      "retrieved_files": [
+        "brakes.md",
+        "transmission.md",
+        "cooling_system.md",
+        "sample_engine_air_filter_manual.txt",
+        "sample_engine_air_filter_manual.txt"
+      ],
+      "latency_seconds": 0.11437290004687384,
+      "requires_abstention_test": true
+    },
+    {
+      "id": "MISS-02",
+      "retrieved_files": [
+        "transmission.md",
+        "cooling_system.md",
+        "sample_engine_air_filter_manual.txt",
+        "brakes.md",
+        "cooling_system.md"
+      ],
+      "latency_seconds": 0.1024801999446936,
+      "requires_abstention_test": true
+    },
+    {
+      "id": "MISS-03",
+      "retrieved_files": [
+        "transmission.md",
+        "brakes.md",
+        "cooling_system.md",
+        "sample_engine_air_filter_manual.txt",
+        "sample_engine_air_filter_manual.txt"
+      ],
+      "latency_seconds": 0.07309969997731969,
+      "requires_abstention_test": true
+    }
+  ]
+}
